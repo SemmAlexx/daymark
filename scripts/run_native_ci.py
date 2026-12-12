@@ -88,6 +88,7 @@ def main():
                 target,
                 "-d",
                 args.device,
+                "--keep-app-running",
                 *["--dart-define=" + k + "=" + v for k, v in defines.items()],
             ]
             result = subprocess.run(
@@ -109,6 +110,21 @@ def main():
             "integration_test/mobile_flow_test.dart",
             {"DAYMARK_TEST_TOKEN": token, "DAYMARK_TEST_URL": "http://10.0.2.2:8965"},
         )["native"]
+        # flutter drive normally uninstalls its package after a scenario.
+        # Keep the actual installed app and database for the force-stop proof.
+        native_db = [
+            "adb",
+            "-s",
+            args.device,
+            "shell",
+            "run-as",
+            "dev.semmalexx.daymark",
+            "ls",
+            "databases/daymark.sqlite",
+        ]
+        assert subprocess.check_output(native_db, text=True).strip() == "databases/daymark.sqlite"
+        proof["firstPhaseAppKeptInstalled"] = True
+        proof["workspaceRestoreUsed"] = False
         assert (
             first["actualAndroid"]
             and first["actualNativeSQLite"]
@@ -135,6 +151,7 @@ def main():
             check=True,
         )
         proof["actualPackageForceStop"] = True
+        assert subprocess.check_output(native_db, text=True).strip() == "databases/daymark.sqlite"
         save()
         second = phase(
             "phase-two",
