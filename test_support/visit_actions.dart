@@ -13,6 +13,11 @@ Finder field(String label) => find.byWidgetPredicate(
   (w) => w is TextField && w.decoration?.labelText == label,
 );
 Future<void> tap(WidgetTester tester, Finder finder) async {
+  final notice = find.byType(SnackBar);
+  if (notice.evaluate().isNotEmpty) {
+    await tester.drag(notice.last, const Offset(0, 300));
+    await tester.pumpAndSettle();
+  }
   if (finder.evaluate().isEmpty) {
     final scrollable = find.byType(Scrollable).first;
     // Visits are lazily built; return to the top before looking below the fold.
