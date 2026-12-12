@@ -11,6 +11,17 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def main():
+    packages = json.loads((ROOT / ".dart_tool/package_config.json").read_text())["packages"]
+
+    def package_path(package):
+        uri = urlparse(package["rootUri"])
+        return (
+            Path(unquote(uri.path))
+            if uri.scheme == "file"
+            else (ROOT / ".dart_tool" / package["rootUri"]).resolve()
+        )
+
+    sdk = package_path(next(p for p in packages if p["name"] == "flutter")).parent.parent
     records = {"pythonRuntime": [], "pythonDevelopment": [], "dartPackages": []}
     notices = [
         "Daymark 1.0 — third-party attribution",
@@ -65,16 +76,11 @@ def main():
             *[p.read_text(errors="replace") for p in texts],
         ]
     lock = (ROOT / "pubspec.lock").read_text()
-    for package in json.loads((ROOT / ".dart_tool/package_config.json").read_text())["packages"]:
+    for package in packages:
         name = package["name"]
         if name == "daymark":
             continue
-        uri = urlparse(package["rootUri"])
-        folder = (
-            Path(unquote(uri.path))
-            if uri.scheme == "file"
-            else (ROOT / ".dart_tool" / package["rootUri"]).resolve()
-        )
+        folder = package_path(package)
         version = re.search(
             r"^version:\s*['\"]?([^\s'\"]+)", (folder / "pubspec.yaml").read_text(), re.M
         )
@@ -83,8 +89,8 @@ def main():
             for p in folder.iterdir()
             if p.is_file() and p.name.lower().startswith(("license", "notice", "copying"))
         )
-        if not texts and folder.is_relative_to(ROOT / ".artifacts/flutter-sdk/packages"):
-            texts = [ROOT / ".artifacts/flutter-sdk/LICENSE"]
+        if not texts and folder.is_relative_to(sdk / "packages"):
+            texts = [sdk / "LICENSE"]
         assert texts, "Missing upstream license: " + name
         block = re.search(r"^  " + re.escape(name) + r":\n(.*?)(?=^  \w|^sdks:)", lock, re.M | re.S)
         integrity = re.search(r"sha256:\s*['\"]?([0-9a-f]{64})", block[1]) if block else None
@@ -105,7 +111,6 @@ def main():
             "Dart/Flutter: " + name,
             *[p.read_text(errors="replace") for p in texts],
         ]
-    sdk = ROOT / ".artifacts/flutter-sdk"
     for label, file in [
         ("Flutter SDK 3.44.5", sdk / "LICENSE"),
         ("Dart SDK 3.12.2", sdk / "bin/cache/dart-sdk/LICENSE"),

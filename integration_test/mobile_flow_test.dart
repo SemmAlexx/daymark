@@ -39,7 +39,7 @@ Future<void> summary(WidgetTester tester, String value) async {
     scrollable: find.byType(Scrollable).first,
   );
   await tester.enterText(f, value);
-  tester.testTextInput.hide();
+  FocusManager.instance.primaryFocus?.unfocus();
   await tester.pumpAndSettle();
 }
 
@@ -90,7 +90,7 @@ void main() {
         field('Follow-up note: Workspace condition'),
         'A replacement door label was requested by the site contact.',
       );
-      tester.testTextInput.hide();
+      FocusManager.instance.primaryFocus?.unfocus();
       await summary(
         tester,
         'Original synthetic handover recorded on this Android device.',
@@ -143,7 +143,7 @@ void main() {
       await tap(tester, find.text('Pair').last);
       await tester.enterText(field('Reference URL'), base);
       await tester.enterText(field('Pairing token'), token);
-      tester.testTextInput.hide();
+      FocusManager.instance.primaryFocus?.unfocus();
       await tap(tester, find.text('Pair').last);
       await waitFor(
         tester,
@@ -204,7 +204,7 @@ void main() {
         field('Reason for revision'),
         'Contact clarified a follow-up during the original synthetic visit.',
       );
-      tester.testTextInput.hide();
+      FocusManager.instance.primaryFocus?.unfocus();
       await tap(tester, find.text('New revision').last);
       await summary(
         tester,
