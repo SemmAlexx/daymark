@@ -47,7 +47,7 @@ Limits: 200 visits, 400 completed revisions, 300 recent journal events, at most 
 
 ## Verification
 
-Verified locally: release-mode APK built and installed on the dedicated Android API 36 emulator; 29 Flutter unit/widget cases including actual desktop SQLite reopen and three widths at enlarged text; 16 Python receiver cases. Separate CI scenarios check Android UI, native SQLite, real local HTTP and a package force-stop/relaunch. **Native CI evidence is pending in this initial source revision.** A browser evidence build is not yet published.
+Verified locally: release-mode APK built and installed on the dedicated Android API 36 emulator; 30 Flutter unit/widget cases including actual desktop SQLite reopen, three widths at enlarged text and a complete narrow-screen visit/revision flow; 16 Python receiver cases. Separate CI scenarios check Android UI, native SQLite, real local HTTP and a package force-stop/relaunch. **Native CI evidence is pending in this initial source revision.** A browser evidence build is not yet published.
 
 ```sh
 flutter analyze --no-pub

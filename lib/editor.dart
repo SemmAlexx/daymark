@@ -329,8 +329,7 @@ class _EditorState extends State<VisitEditor> {
                     const SizedBox(height: 22),
                     Row(
                       children: [
-                        sectionLabel('THE VISIT CHECKLIST'),
-                        const Spacer(),
+                        Expanded(child: sectionLabel('THE VISIT CHECKLIST')),
                         Text(
                           '$answered / 6',
                           style: const TextStyle(
