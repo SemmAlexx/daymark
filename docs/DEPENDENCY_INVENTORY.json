@@ -1,0 +1,1114 @@
+{
+  "pythonRuntime": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "upstream": "https://pypi.org/project/annotated-doc/0.0.7/",
+      "license": "MIT"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "upstream": "https://pypi.org/project/annotated-types/0.8.0/",
+      "license": "MIT"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "upstream": "https://pypi.org/project/anyio/4.16.0/",
+      "license": "MIT"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "upstream": "https://pypi.org/project/certifi/2026.11.20/",
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "upstream": "https://pypi.org/project/click/8.5.1/",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.167.0",
+      "upstream": "https://pypi.org/project/fastapi/0.167.0/",
+      "license": "MIT"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "upstream": "https://pypi.org/project/h11/0.16.0/",
+      "license": "MIT"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "upstream": "https://pypi.org/project/httpcore/1.0.9/",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "httpx",
+      "version": "0.29.0",
+      "upstream": "https://pypi.org/project/httpx/0.29.0/",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "idna",
+      "version": "3.22",
+      "upstream": "https://pypi.org/project/idna/3.22/",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.1",
+      "upstream": "https://pypi.org/project/opentelemetry-api/1.46.1/",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "upstream": "https://pypi.org/project/pydantic/2.14.4/",
+      "license": "MIT"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5",
+      "upstream": "https://pypi.org/project/pydantic-core/2.50.5/",
+      "license": "MIT"
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "upstream": "https://pypi.org/project/starlette/1.10.0/",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "upstream": "https://pypi.org/project/typing-extensions/4.16.0/",
+      "license": "PSF-2.0"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "upstream": "https://pypi.org/project/typing-inspection/0.4.5/",
+      "license": "MIT"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.56.0",
+      "upstream": "https://pypi.org/project/uvicorn/0.56.0/",
+      "license": "BSD-3-Clause"
+    }
+  ],
+  "pythonDevelopment": [
+    {
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "upstream": "https://pypi.org/project/iniconfig/2.3.1/",
+      "license": "MIT"
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "upstream": "https://pypi.org/project/packaging/26.4/",
+      "license": "Apache-2.0 OR BSD-2-Clause"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "upstream": "https://pypi.org/project/pluggy/1.7.0/",
+      "license": "MIT"
+    },
+    {
+      "name": "pygments",
+      "version": "2.21.0",
+      "upstream": "https://pypi.org/project/pygments/2.21.0/",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0",
+      "upstream": "https://pypi.org/project/pytest/9.2.0/",
+      "license": "MIT"
+    },
+    {
+      "name": "ruff",
+      "version": "0.17.7",
+      "upstream": "https://pypi.org/project/ruff/0.17.7/",
+      "license": "MIT"
+    }
+  ],
+  "dartPackages": [
+    {
+      "name": "android_file_picker",
+      "version": "2.4.0",
+      "source": "pub.dev",
+      "lockSha256": "1b741285ad9a1f1e095d2e4ce54c8f27b58029f9cb5f04f735273d98f1f1ed7c",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "12f7222de745bab3710ba88b59f33484ca423aa5e1deac9e56ed946706d5abab"
+        }
+      ]
+    },
+    {
+      "name": "archive",
+      "version": "4.7.1",
+      "source": "pub.dev",
+      "lockSha256": "2fda90592c0afd219c5e285618a98da835cd10df38372666093d25dfe457a2d0",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "32f97d332eae7453ec4079858e6f1d74be85beeb6d3881068b47d02a379cccea"
+        },
+        {
+          "name": "LICENSE-other.md",
+          "sha256": "b8861b258b8eedd1605f5203b0f51e8022c5c156cb97da1c465e4e355672738b"
+        }
+      ]
+    },
+    {
+      "name": "args",
+      "version": "2.7.0",
+      "source": "pub.dev",
+      "lockSha256": "d0481093c50b1da8910eb0bb301626d4d8eb7284aa739614d2b394ee09e3ea04",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "dfb09c74e29386cd3e2719f32d4995d59526179753931d31840757c77fbf2791"
+        }
+      ]
+    },
+    {
+      "name": "async",
+      "version": "2.13.1",
+      "source": "pub.dev",
+      "lockSha256": "e2eb0491ba5ddb6177742d2da23904574082139b07c1e33b8503b9f46f3e1a37",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "ff15faa32a2e638107b7789592b14426162a75ba620044ee2340a20ec6ce5e73"
+        }
+      ]
+    },
+    {
+      "name": "barcode",
+      "version": "2.2.9",
+      "source": "pub.dev",
+      "lockSha256": "7b6729c37e3b7f34233e2318d866e8c48ddb46c1f7ad01ff7bb2a8de1da2b9f4",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "cc4d4de0920b0d3912203b5d9aa76728ac4a11087f55da9ea00576db7d1e34e2"
+        }
+      ]
+    },
+    {
+      "name": "bidi",
+      "version": "2.0.13",
+      "source": "pub.dev",
+      "lockSha256": "77f475165e94b261745cf1032c751e2032b8ed92ccb2bf5716036db79320637d",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "55a7db11d87de5d70e7de04e41abec1d25f4f7dc12d67261ed747403a2280d3e"
+        }
+      ]
+    },
+    {
+      "name": "boolean_selector",
+      "version": "2.1.2",
+      "source": "pub.dev",
+      "lockSha256": "8aab1771e1243a5063b8b0ff68042d67334e3feab9e95b9490f9a6ebf73b42ea",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "b71519245009a3b8f126196a5408ec031e216e8e0d985085958c6543f82a8a2a"
+        }
+      ]
+    },
+    {
+      "name": "characters",
+      "version": "1.4.1",
+      "source": "pub.dev",
+      "lockSha256": "faf38497bda5ead2a8c7615f4f7939df04333478bf32e4173fcb06d428b5716b",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "0371d1da6a57fb791db29d29b95333429205f51f3cb2eb3a0c12d91838a38744"
+        }
+      ]
+    },
+    {
+      "name": "clock",
+      "version": "1.1.2",
+      "source": "pub.dev",
+      "lockSha256": "fddb70d9b5277016c77a80201021d40a2247104d9f4aa7bab7157b7e3f05b84b",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        }
+      ]
+    },
+    {
+      "name": "code_assets",
+      "version": "1.2.1",
+      "source": "pub.dev",
+      "lockSha256": "bf394f466ba9205f1812a0433b392d6af280f155f56651eda7c18cc32ed493b8",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "21ae23b0b9ff67a2dc75ab085d1e8db8ac548c5faf370af17f28dd2ef3b52b7b"
+        }
+      ]
+    },
+    {
+      "name": "collection",
+      "version": "1.19.1",
+      "source": "pub.dev",
+      "lockSha256": "2f5709ae4d3d59dd8f7cd309b4e023046b57d8a6c82130785d2b0e5868084e76",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "ff15faa32a2e638107b7789592b14426162a75ba620044ee2340a20ec6ce5e73"
+        }
+      ]
+    },
+    {
+      "name": "cross_file",
+      "version": "0.3.5+5",
+      "source": "pub.dev",
+      "lockSha256": "f141ea4f277af142a0356955707f6556f37b03947d39d55585981a06ca437bd6",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+        }
+      ]
+    },
+    {
+      "name": "crypto",
+      "version": "3.0.8",
+      "source": "pub.dev",
+      "lockSha256": "e3626ae6270383c9e3a549f34c9e4cd26c09ae6a9adaab2bf4737a00340efdc4",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "ad6a71997da90924b2cfb1fb47ec46537f70faf469efe016168794ae45ed6888"
+        }
+      ]
+    },
+    {
+      "name": "dbus",
+      "version": "0.8.1",
+      "source": "pub.dev",
+      "lockSha256": "fe6b46eae35441227e9e750656d06a4f40c230fe96e4390da7d7ebc69a60f0b3",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+        }
+      ]
+    },
+    {
+      "name": "fake_async",
+      "version": "1.3.3",
+      "source": "pub.dev",
+      "lockSha256": "5368f224a74523e8d2e7399ea1638b37aecfca824a3cc4dfdf77bf1fa905ac44",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        }
+      ]
+    },
+    {
+      "name": "ffi",
+      "version": "2.2.0",
+      "source": "pub.dev",
+      "lockSha256": "6d7fd89431262d8f3125e81b50d3847a091d846eafcd4fdb88dd06f36d705a45",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "0371d1da6a57fb791db29d29b95333429205f51f3cb2eb3a0c12d91838a38744"
+        }
+      ]
+    },
+    {
+      "name": "ffi_leak_tracker",
+      "version": "0.1.2",
+      "source": "pub.dev",
+      "lockSha256": "4093d4ef9ca06ffe2786e73bfb25e22aa92112b9bb4ec941f11e3e6b61489a97",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "332f290333e64ed007b4f59aeeebd8fd3ceaadfbfa226a6cf2a3ab1583281624"
+        }
+      ]
+    },
+    {
+      "name": "file",
+      "version": "7.0.1",
+      "source": "pub.dev",
+      "lockSha256": "a3b4f84adafef897088c160faf7dfffb7696046cb13ae90b508c2cbc95d3b8d4",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "f6df86b1412172537273e8e80ee2fb8a66aa7307ce0b39ea5ddab47ca41b8c49"
+        }
+      ]
+    },
+    {
+      "name": "file_picker",
+      "version": "13.6.1",
+      "source": "pub.dev",
+      "lockSha256": "3716f87695a8247e6dcf739cf97e1189ff5a28c90abbbbae02622beb6e2a7412",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "6278994817bd65fa32404e53c3a62a09d824d3f9a71f7fadcaca3e4f02641d66"
+        }
+      ]
+    },
+    {
+      "name": "file_picker_darwin",
+      "version": "2.7.0",
+      "source": "pub.dev",
+      "lockSha256": "0a5cf2524770928655aa2156c2901d3eb6a61d146a821e434c24e72e2231a0b6",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "12f7222de745bab3710ba88b59f33484ca423aa5e1deac9e56ed946706d5abab"
+        }
+      ]
+    },
+    {
+      "name": "file_picker_linux",
+      "version": "2.1.0",
+      "source": "pub.dev",
+      "lockSha256": "bb50ad23ba926b90b572705a7d13e1db4d84261e841d09d72218a749b292b678",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "12f7222de745bab3710ba88b59f33484ca423aa5e1deac9e56ed946706d5abab"
+        }
+      ]
+    },
+    {
+      "name": "file_picker_platform_interface",
+      "version": "4.5.0",
+      "source": "pub.dev",
+      "lockSha256": "9d94eb4c82bb1cc49a986fe8c463f320c65b429c0b47caa1d3e857645babb8d4",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "12f7222de745bab3710ba88b59f33484ca423aa5e1deac9e56ed946706d5abab"
+        }
+      ]
+    },
+    {
+      "name": "file_picker_web",
+      "version": "4.3.0",
+      "source": "pub.dev",
+      "lockSha256": "39ba9d00344b6bb4c08cc2d561287d7850a998ef6ee55b6b94e12ee6d4529f9c",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "12f7222de745bab3710ba88b59f33484ca423aa5e1deac9e56ed946706d5abab"
+        }
+      ]
+    },
+    {
+      "name": "flutter",
+      "version": "Flutter SDK 3.44.5",
+      "source": "Flutter SDK 3.44.5",
+      "lockSha256": null,
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "a598db94b6290ffbe10b5ecf911057b6a943351c727fdda9e5f2891d68700a20"
+        }
+      ]
+    },
+    {
+      "name": "flutter_driver",
+      "version": "Flutter SDK 3.44.5",
+      "source": "Flutter SDK 3.44.5",
+      "lockSha256": null,
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "a598db94b6290ffbe10b5ecf911057b6a943351c727fdda9e5f2891d68700a20"
+        }
+      ]
+    },
+    {
+      "name": "flutter_lints",
+      "version": "6.0.0",
+      "source": "pub.dev",
+      "lockSha256": "3105dc8492f6183fb076ccf1f351ac3d60564bff92e20bfc4af9cc1651f4e7e1",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+        }
+      ]
+    },
+    {
+      "name": "flutter_test",
+      "version": "Flutter SDK 3.44.5",
+      "source": "Flutter SDK 3.44.5",
+      "lockSha256": null,
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "a598db94b6290ffbe10b5ecf911057b6a943351c727fdda9e5f2891d68700a20"
+        }
+      ]
+    },
+    {
+      "name": "flutter_web_plugins",
+      "version": "Flutter SDK 3.44.5",
+      "source": "Flutter SDK 3.44.5",
+      "lockSha256": null,
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "a598db94b6290ffbe10b5ecf911057b6a943351c727fdda9e5f2891d68700a20"
+        }
+      ]
+    },
+    {
+      "name": "fuchsia_remote_debug_protocol",
+      "version": "Flutter SDK 3.44.5",
+      "source": "Flutter SDK 3.44.5",
+      "lockSha256": null,
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "a598db94b6290ffbe10b5ecf911057b6a943351c727fdda9e5f2891d68700a20"
+        }
+      ]
+    },
+    {
+      "name": "glob",
+      "version": "2.2.0",
+      "source": "pub.dev",
+      "lockSha256": "218aeb56050c714f62a3182775320dfa04602b55074873e24e31bbd39bda96fb",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+        }
+      ]
+    },
+    {
+      "name": "hooks",
+      "version": "2.0.2",
+      "source": "pub.dev",
+      "lockSha256": "9a62a50b50b769a737bc0a8ff381f333529df3ab746b2f6b02e83760231455ba",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "21ae23b0b9ff67a2dc75ab085d1e8db8ac548c5faf370af17f28dd2ef3b52b7b"
+        }
+      ]
+    },
+    {
+      "name": "http",
+      "version": "1.7.0",
+      "source": "pub.dev",
+      "lockSha256": "79f17b885a65319586e991fd2a5adaf1cb5d42e2a5c284ed9eb214fb7fa0346c",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+        }
+      ]
+    },
+    {
+      "name": "http_parser",
+      "version": "4.1.3",
+      "source": "pub.dev",
+      "lockSha256": "4cd9cbf928bc9317e66a752acb5a2bc04b35a69d3297526d6e754eca29b672be",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+        }
+      ]
+    },
+    {
+      "name": "image",
+      "version": "4.13.1",
+      "source": "pub.dev",
+      "lockSha256": "bc13f61f0f5cb77936e78ae5dae3800f442718dac5d2bc4654f03c239230ed0c",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "f3c17da84e0780e1c334325c73098257c32221d62498ed55ef3c1361904925aa"
+        },
+        {
+          "name": "LICENSE-other.md",
+          "sha256": "dea0e9e446e57c0987d241d5471e47e7b66796fb286706ec993c3fa6696cb08e"
+        }
+      ]
+    },
+    {
+      "name": "integration_test",
+      "version": "Flutter SDK 3.44.5",
+      "source": "Flutter SDK 3.44.5",
+      "lockSha256": null,
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "a598db94b6290ffbe10b5ecf911057b6a943351c727fdda9e5f2891d68700a20"
+        }
+      ]
+    },
+    {
+      "name": "leak_tracker",
+      "version": "11.0.2",
+      "source": "pub.dev",
+      "lockSha256": "33e2e26bdd85a0112ec15400c8cbffea70d0f9c3407491f672a2fad47915e2de",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "08a004aa8956c3cf3b24f7f69c966247233953e18e6afaa61191ea47b7eb70f6"
+        }
+      ]
+    },
+    {
+      "name": "leak_tracker_flutter_testing",
+      "version": "3.0.10",
+      "source": "pub.dev",
+      "lockSha256": "1dbc140bb5a23c75ea9c4811222756104fbcd1a27173f0c34ca01e16bea473c1",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "08a004aa8956c3cf3b24f7f69c966247233953e18e6afaa61191ea47b7eb70f6"
+        }
+      ]
+    },
+    {
+      "name": "leak_tracker_testing",
+      "version": "3.0.2",
+      "source": "pub.dev",
+      "lockSha256": "8d5a2d49f4a66b49744b23b018848400d23e54caf9463f4eb20df3eb8acb2eb1",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "08a004aa8956c3cf3b24f7f69c966247233953e18e6afaa61191ea47b7eb70f6"
+        }
+      ]
+    },
+    {
+      "name": "lints",
+      "version": "6.1.0",
+      "source": "pub.dev",
+      "lockSha256": "12f842a479589fea194fe5c5a3095abc7be0c1f2ddfa9a0e76aed1dbd26a87df",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "421fe78c3b5df297f8b4ab2c74f2450a274ee6d245a113091f6b9f90570af193"
+        }
+      ]
+    },
+    {
+      "name": "logging",
+      "version": "1.3.0",
+      "source": "pub.dev",
+      "lockSha256": "c8245ada5f1717ed44271ed1c26b8ce85ca3228fd2ffdb75468ab01979309d61",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "dfb09c74e29386cd3e2719f32d4995d59526179753931d31840757c77fbf2791"
+        }
+      ]
+    },
+    {
+      "name": "matcher",
+      "version": "0.12.19",
+      "source": "pub.dev",
+      "lockSha256": "dc0b7dc7651697ea4ff3e69ef44b0407ea32c487a39fff6a4004fa585e901861",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+        }
+      ]
+    },
+    {
+      "name": "material_color_utilities",
+      "version": "0.13.0",
+      "source": "pub.dev",
+      "lockSha256": "9c337007e82b1889149c82ed242ed1cb24a66044e30979c44912381e9be4c48b",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "d103f246ef4c18dab8af0c1dcf6a8af884e5cff554da7261a48ac43c17d98f2e"
+        }
+      ]
+    },
+    {
+      "name": "meta",
+      "version": "1.18.0",
+      "source": "pub.dev",
+      "lockSha256": "1741988757a65eb6b36abe716829688cf01910bbf91c34354ff7ec1c3de2b349",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "b71519245009a3b8f126196a5408ec031e216e8e0d985085958c6543f82a8a2a"
+        }
+      ]
+    },
+    {
+      "name": "native_toolchain_c",
+      "version": "0.19.2",
+      "source": "pub.dev",
+      "lockSha256": "f9c168717100ae6d9fee9ffb0be379bf1f8b26b0f6bcbd4fdddcd931993a6a72",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "aa81abb1ac43e40d2f5a606385edd37e974a5858d4109f7f439dd43d964487a7"
+        }
+      ]
+    },
+    {
+      "name": "path",
+      "version": "1.9.1",
+      "source": "pub.dev",
+      "lockSha256": "75cca69d1490965be98c73ceaea117e8a04dd21217b37b292c9ddbec0d955bc5",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+        }
+      ]
+    },
+    {
+      "name": "path_parsing",
+      "version": "1.1.0",
+      "source": "pub.dev",
+      "lockSha256": "883402936929eac138ee0a45da5b0f2c80f89913e6dc3bf77eb65b84b409c6ca",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "f4fc0fe1e273823b06540b3b948640ff81f3a5c5dc7088972eef662fe450ad77"
+        }
+      ]
+    },
+    {
+      "name": "pdf",
+      "version": "3.13.1",
+      "source": "pub.dev",
+      "lockSha256": "6e40827f370d196e97c6611724d923a3d86c431ce8e2ce1e59edd03a67a1a6e6",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "cc4d4de0920b0d3912203b5d9aa76728ac4a11087f55da9ea00576db7d1e34e2"
+        }
+      ]
+    },
+    {
+      "name": "petitparser",
+      "version": "7.0.2",
+      "source": "pub.dev",
+      "lockSha256": "91bd59303e9f769f108f8df05e371341b15d59e995e6806aefab827b58336675",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "d2e8ffdbe89acbc10d5d1f2b03e7dbddf0a9f1742e809176682b62ef3d573b3e"
+        }
+      ]
+    },
+    {
+      "name": "platform",
+      "version": "3.2.0",
+      "source": "pub.dev",
+      "lockSha256": "a36d119c13416516a7b5913fbe8af8531e11633d784c550b2125f76c758524ec",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "143839f62c9b7f88143ea9f688361c27050888acde7696b34e04414bd254fafc"
+        }
+      ]
+    },
+    {
+      "name": "plugin_platform_interface",
+      "version": "2.1.8",
+      "source": "pub.dev",
+      "lockSha256": "4820fbfdb9478b1ebae27888254d445073732dae3d6ea81f0b7e06d5dedc3f02",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+        }
+      ]
+    },
+    {
+      "name": "posix",
+      "version": "6.5.4",
+      "source": "pub.dev",
+      "lockSha256": "613646d076944f3acc125830af935b48d4b8a57a388691547bbfd25b434f4d63",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "aaf6271abd048deb3125828613f1797b7556472de6c7acd7103bd43e9cb6a84b"
+        }
+      ]
+    },
+    {
+      "name": "process",
+      "version": "5.0.6",
+      "source": "pub.dev",
+      "lockSha256": "4242ba3508d37e01808bdf71ad1d5bb93a8d671bf2e7450e6b1b353fb0808891",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "5f018bbc25a55406d7a4e1d3229135439e315210b0050ca56dbb367a4934e85d"
+        }
+      ]
+    },
+    {
+      "name": "pub_semver",
+      "version": "2.2.1",
+      "source": "pub.dev",
+      "lockSha256": "261236774e8b1d69cfc6b9eabbc96c40f25e7a2d6b171f3385d4f65d5734fb24",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+        }
+      ]
+    },
+    {
+      "name": "qr",
+      "version": "3.0.3",
+      "source": "pub.dev",
+      "lockSha256": "2c0189dca64a3ab08dda7acd7911c89af2374f08eb4eaded3e8ef4609f3b9c8b",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "1d6c0bc8208cd835577eeb9195dc646f092728b62803abd60c404d984524abf7"
+        }
+      ]
+    },
+    {
+      "name": "record_use",
+      "version": "0.6.0",
+      "source": "pub.dev",
+      "lockSha256": "2551bd8eecfe95d14ae75f6021ad0248be5c27f138c2ec12fcb52b500b3ba1ed",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "1cda25a8de6880c5338de0b4a06ee89e8537c213eb1379c16a4c035bfd198b5c"
+        }
+      ]
+    },
+    {
+      "name": "sky_engine",
+      "version": "Flutter SDK 3.44.5",
+      "source": "Flutter SDK 3.44.5",
+      "lockSha256": null,
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "82a5f93f918f99ff82af18c8be176c709dc812cb3f5e1e1cd93847bdeb0f9369"
+        }
+      ]
+    },
+    {
+      "name": "source_span",
+      "version": "1.10.2",
+      "source": "pub.dev",
+      "lockSha256": "56a02f1f4cd1a2d96303c0144c93bd6d909eea6bee6bf5a0e0b685edbd4c47ab",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+        }
+      ]
+    },
+    {
+      "name": "sqflite",
+      "version": "2.4.7",
+      "source": "pub.dev",
+      "lockSha256": "311c7c29259ff1e8b7f56c5a4bce7095360d28b8a70e16a6c5bb2a3909ad51d7",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "c81f9454cf3107c116bc3c1fd22b7d751523a2b11e17cf90c0db3327d3c9e0da"
+        }
+      ]
+    },
+    {
+      "name": "sqflite_android",
+      "version": "2.4.7",
+      "source": "pub.dev",
+      "lockSha256": "d170983377e8fb34bb69c7c7390011a2925c9d830554cc65b359e9d1209a1b6f",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "c81f9454cf3107c116bc3c1fd22b7d751523a2b11e17cf90c0db3327d3c9e0da"
+        }
+      ]
+    },
+    {
+      "name": "sqflite_common",
+      "version": "2.5.18",
+      "source": "pub.dev",
+      "lockSha256": "9c86a3eae1164f98b21f57c8aec04830fe77d00f06c042f91cb01eb1d8605015",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "c81f9454cf3107c116bc3c1fd22b7d751523a2b11e17cf90c0db3327d3c9e0da"
+        }
+      ]
+    },
+    {
+      "name": "sqflite_common_ffi",
+      "version": "2.4.8",
+      "source": "pub.dev",
+      "lockSha256": "6cab7807a0fc5b254ed294477bed122c726cb006ad80a5f726bc9dda6e4f7d9d",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "c81f9454cf3107c116bc3c1fd22b7d751523a2b11e17cf90c0db3327d3c9e0da"
+        }
+      ]
+    },
+    {
+      "name": "sqflite_darwin",
+      "version": "2.4.6",
+      "source": "pub.dev",
+      "lockSha256": "6ef57df819b502e306d0b58ba6cb614952d294b825c003feba3c47764c20a825",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "c81f9454cf3107c116bc3c1fd22b7d751523a2b11e17cf90c0db3327d3c9e0da"
+        }
+      ]
+    },
+    {
+      "name": "sqflite_platform_interface",
+      "version": "2.4.4+1",
+      "source": "pub.dev",
+      "lockSha256": "2d465ed58e4d7da95fddd92919ca1cd29cd19fe087b3165eac914bec6fe22437",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "c81f9454cf3107c116bc3c1fd22b7d751523a2b11e17cf90c0db3327d3c9e0da"
+        }
+      ]
+    },
+    {
+      "name": "sqlite3",
+      "version": "3.5.2",
+      "source": "pub.dev",
+      "lockSha256": "4c7fe79840389aaeaf05fd093f795b631b5a98e2bd28d54e555c100f4a9c7a1c",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "67e5d73a3a0c6e41f33d688a672b1161bf7f16e04da9ae48a7a14f1ba7436a4d"
+        }
+      ]
+    },
+    {
+      "name": "stack_trace",
+      "version": "1.12.1",
+      "source": "pub.dev",
+      "lockSha256": "8b27215b45d22309b5cddda1aa2b19bdfec9df0e765f2de506401c071d38d1b1",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "ff0b91d4f3c32b25cb6ec84985e8da89b0ba2a2b2f7eef353cda5e5423a20390"
+        }
+      ]
+    },
+    {
+      "name": "stream_channel",
+      "version": "2.1.4",
+      "source": "pub.dev",
+      "lockSha256": "969e04c80b8bcdf826f8f16579c7b14d780458bd97f56d107d3950fdbeef059d",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "ff15faa32a2e638107b7789592b14426162a75ba620044ee2340a20ec6ce5e73"
+        }
+      ]
+    },
+    {
+      "name": "string_scanner",
+      "version": "1.4.1",
+      "source": "pub.dev",
+      "lockSha256": "921cd31725b72fe181906c6a94d987c78e3b98c2e205b397ea399d4054872b43",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+        }
+      ]
+    },
+    {
+      "name": "sync_http",
+      "version": "0.3.2",
+      "source": "pub.dev",
+      "lockSha256": "c98e5af8b82c620279a77463f3559eddd61017cc1c6502b57b62a07fff84b221",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "b9b748d4dd6f725387bf69e96df4e4ebff167ae83547954242a731504d037644"
+        }
+      ]
+    },
+    {
+      "name": "synchronized",
+      "version": "3.6.1+3",
+      "source": "pub.dev",
+      "lockSha256": "3a36b5dba31187941b52b68e13311f0d8c1b638b2864af50eaf2f91d249d072a",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "6d07c6bb60afb906049d507e19fcc4c6b59e35c0dd0f8a7302e87b3fb0576900"
+        }
+      ]
+    },
+    {
+      "name": "term_glyph",
+      "version": "1.2.2",
+      "source": "pub.dev",
+      "lockSha256": "7f554798625ea768a7518313e58f83891c7f5024f88e46e7182a4558850a4b8e",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "ea97a7558a7bd7cee4e2355f7529e3cbebb0dcbb546ddb9a90f10c9eb6b08da5"
+        }
+      ]
+    },
+    {
+      "name": "test_api",
+      "version": "0.7.11",
+      "source": "pub.dev",
+      "lockSha256": "949a932224383300f01be9221c39180316445ecb8e7547f70a41a35bf421fb9e",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "ff1b9f0df9036c04be424b1e3ce12789bea880ad5ffc3a48e069ae2d40a087a4"
+        }
+      ]
+    },
+    {
+      "name": "typed_data",
+      "version": "1.4.0",
+      "source": "pub.dev",
+      "lockSha256": "f9049c039ebfeb4cf7a7104a675823cd72dba8297f264b6637062516699fa006",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "ff15faa32a2e638107b7789592b14426162a75ba620044ee2340a20ec6ce5e73"
+        }
+      ]
+    },
+    {
+      "name": "vector_math",
+      "version": "2.2.0",
+      "source": "pub.dev",
+      "lockSha256": "d530bd74fea330e6e364cda7a85019c434070188383e1cd8d9777ee586914c5b",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "b5d856a1e27e9ebea4957fc3526f1c65782a04894b113c6b3b0fb1321dbdec55"
+        }
+      ]
+    },
+    {
+      "name": "vm_service",
+      "version": "15.4.0",
+      "source": "pub.dev",
+      "lockSha256": "89b11d62e1040ee681af3b4f1c97a803ecbf010c6e8b9c5896ee5b08c3bf7b78",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "ad6a71997da90924b2cfb1fb47ec46537f70faf469efe016168794ae45ed6888"
+        }
+      ]
+    },
+    {
+      "name": "web",
+      "version": "1.1.1",
+      "source": "pub.dev",
+      "lockSha256": "868d88a33d8a87b18ffc05f9f030ba328ffefba92d6c127917a2ba740f9cfe4a",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "aa913ff50d7542eb8cc35b9f48a80928ac6819ba9057f85d424655e3e8dc271c"
+        }
+      ]
+    },
+    {
+      "name": "webdriver",
+      "version": "3.2.0",
+      "source": "pub.dev",
+      "lockSha256": "28b82ec894fed45dd71c23ba62d1af973ed97dd59a4f5790a4d38b0b13e5657e",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "74cb46b123c9fa918ea8e0a0f5be736a1cd661edf145ccc723dc7ce30324ebab"
+        }
+      ]
+    },
+    {
+      "name": "win32",
+      "version": "6.4.0",
+      "source": "pub.dev",
+      "lockSha256": "a0b93865d5644f11cf6a8c3f6db909f1ec168958b5805f6cc684adea957cd63d",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "87ef8bccdd619f2345ba5b9026cf1d6cccb305e36ab83849a8a3af9293abde7e"
+        }
+      ]
+    },
+    {
+      "name": "windows_file_picker",
+      "version": "2.2.0",
+      "source": "pub.dev",
+      "lockSha256": "b71e85917b0ec2bae23c2c08336c22384590231e6572cc61b6e1060eff66c892",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "12f7222de745bab3710ba88b59f33484ca423aa5e1deac9e56ed946706d5abab"
+        }
+      ]
+    },
+    {
+      "name": "xml",
+      "version": "7.0.1",
+      "source": "pub.dev",
+      "lockSha256": "67f0aff7be013d107995e9b75bf4e7f2c3ef2dfdb2c8e68024bba0a7fd5756a4",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "0be767174b97278f17da4923a74169e8645631f03ea3d8482ec3523c9b1a0dd3"
+        }
+      ]
+    },
+    {
+      "name": "yaml",
+      "version": "3.1.4",
+      "source": "pub.dev",
+      "lockSha256": "f67cdd8e07d3c6329146aaef1ba043542b3134c12489f553ca9a7435d1068aea",
+      "licenseFiles": [
+        {
+          "name": "LICENSE",
+          "sha256": "d47b93335401b052d79a2f5a3710e4cf7b5aed782faedf84d40fbdd6eb934ec7"
+        }
+      ]
+    }
+  ]
+}

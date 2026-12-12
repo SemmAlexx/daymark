@@ -1,0 +1,35 @@
+name: daymark
+description: Offline Android service visits with durable drafts, immutable reports and inspectable API handover.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: 2.4.7
+  path: 1.9.1
+  crypto: 3.0.8
+  http: 1.7.0
+  pdf: 3.13.1
+  file_picker: 13.6.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: 6.0.0
+  sqflite_common_ffi: 2.4.8
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/evidence.json
+    - assets/fonts/Roboto-Regular.ttf
+    - assets/fonts/Roboto-Bold.ttf
+    - assets/fonts/Roboto_LICENSE.txt
+  fonts:
+    - family: DaymarkSans
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
