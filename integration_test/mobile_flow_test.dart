@@ -19,6 +19,13 @@ Finder field(String label) => find.byWidgetPredicate(
   (w) => w is TextField && w.decoration?.labelText == label,
 );
 Future<void> tap(WidgetTester tester, Finder finder) async {
+  if (finder.evaluate().isEmpty) {
+    final scrollable = find.byType(Scrollable).first;
+    // Visits are lazily built; return to the top before looking below the fold.
+    await tester.drag(scrollable, const Offset(0, 2500));
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(finder, 250, scrollable: scrollable);
+  }
   await tester.ensureVisible(finder);
   await tester.tap(finder);
   await tester.pumpAndSettle();
