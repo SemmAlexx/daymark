@@ -13,6 +13,7 @@ Finder field(String label) => find.byWidgetPredicate(
   (w) => w is TextField && w.decoration?.labelText == label,
 );
 Future<void> tap(WidgetTester tester, Finder finder) async {
+  await tester.pumpAndSettle();
   final notice = find.byType(SnackBar);
   if (notice.evaluate().isNotEmpty) {
     await tester.drag(notice.last, const Offset(0, 300));

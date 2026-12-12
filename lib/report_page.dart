@@ -1,5 +1,6 @@
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'domain.dart';
 import 'repository.dart';
 import 'theme.dart';
@@ -31,7 +32,9 @@ class _ReportState extends State<ReportPage> {
       if (mounted) {
         toast(
           context,
-          uri == null
+          kIsWeb
+              ? 'Download requested. Check your browser downloads.'
+              : uri == null
               ? 'Saving cancelled.'
               : 'Report saved to your chosen location.',
         );

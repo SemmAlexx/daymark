@@ -120,7 +120,7 @@ void main() {
       );
       expect(fault.statusCode, 200);
       await tap(tester, find.text('Reports').last);
-      await tap(tester, find.textContaining('Sync now').last);
+      await tap(tester, find.textContaining('Sync now'));
       await waitFor(
         tester,
         () => find.textContaining('0 reports received').evaluate().isNotEmpty,
@@ -137,7 +137,7 @@ void main() {
             committed.statusCode == 200 &&
             jsonDecode(committed.body)['sha256'] == first.hash,
       );
-      await tap(tester, find.textContaining('Sync now').last);
+      await tap(tester, find.textContaining('Sync now'));
       await waitFor(
         tester,
         () => find.textContaining('1 report received').evaluate().isNotEmpty,
@@ -182,7 +182,12 @@ void main() {
                 ) ==
                 bytesFingerprint(pdf),
       );
-      await tap(tester, find.textContaining('Sync now').last);
+      await tester.pumpAndSettle();
+      await waitFor(
+        tester,
+        () => find.textContaining('Sync now').evaluate().isNotEmpty,
+      );
+      await tap(tester, find.textContaining('Sync now'));
       await waitFor(
         tester,
         () => find.textContaining('1 report received').evaluate().isNotEmpty,
