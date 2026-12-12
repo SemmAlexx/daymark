@@ -1,0 +1,733 @@
+{
+  "status": "passed",
+  "actualAndroidEmulator": true,
+  "actualPackageForceStop": true,
+  "device": "emulator-5554",
+  "firstPhaseAppKeptInstalled": true,
+  "workspaceRestoreUsed": false,
+  "androidApiLevel": "36",
+  "nativeScenarios": 2,
+  "nativeCheckpoints": 17,
+  "phaseOne": {
+    "actualAndroid": true,
+    "actualNativeSQLite": true,
+    "actualHttp": true,
+    "checkCount": 11,
+    "checks": [
+      "native_sqlite_workspace_starts_offline",
+      "ui_draft_is_committed_to_native_sqlite",
+      "ui_completion_creates_one_immutable_revision",
+      "actual_android_pdf_bytes_are_generated_and_cached",
+      "native_ui_pairs_the_actual_owned_python_api",
+      "lost_ack_commits_remotely_but_stays_queued_on_android",
+      "second_sync_reads_receipt_without_a_second_upload",
+      "ui_revision_preserves_the_first_sealed_body_and_pdf",
+      "separate_revision_has_its_own_verified_receipt",
+      "second_visit_draft_is_committed_before_process_restart",
+      "device_export_excludes_the_pairing_token"
+    ],
+    "firstReportId": "76928d55-495e-4134-9096-f1105ba45f13",
+    "firstReportHash": "e2fa6ec1cacdefd9ba24964a66ce3b155f8383475113742d769682f8cbd27dcc",
+    "firstPdfSha256": "39efcbef65a4ba18bef5fbcd9dd55737ca9dfd16b4cc027c6c9bdd024d0b0f35",
+    "workspace": {
+      "contract": "daymark-device-v1",
+      "capturedAt": "2026-12-12T04:48:14.655248Z",
+      "deviceDate": "2026-12-12",
+      "visits": [
+        {
+          "id": "bd5adee7-a8f2-4e2e-bff1-1f7c807f1ab0",
+          "site": "Atelier 17",
+          "contact": "Alex Green",
+          "date": "2026-12-12",
+          "status": "draft",
+          "revision": 1,
+          "version": 2,
+          "draft": {
+            "checks": [
+              {
+                "id": "access",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "workspace",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "equipment",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "supplies",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "handover",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "followup",
+                "note": "",
+                "outcome": ""
+              }
+            ],
+            "summary": "Saved before stopping Android; this draft must survive the real process restart."
+          }
+        },
+        {
+          "id": "a18b84f0-ff42-4fdd-a2b9-ebed0fbabbae",
+          "site": "Harbour Annex",
+          "contact": "Taylor Quinn",
+          "date": "2026-12-12",
+          "status": "scheduled",
+          "revision": 1,
+          "version": 1,
+          "draft": {
+            "checks": [
+              {
+                "id": "access",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "workspace",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "equipment",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "supplies",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "handover",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "followup",
+                "note": "",
+                "outcome": ""
+              }
+            ],
+            "summary": ""
+          }
+        },
+        {
+          "id": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "site": "Morrow House",
+          "contact": "Jamie Lee",
+          "date": "2026-12-12",
+          "status": "complete",
+          "revision": 2,
+          "version": 5,
+          "draft": {
+            "checks": [
+              {
+                "id": "access",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "workspace",
+                "note": "A replacement door label was requested by the site contact.",
+                "outcome": "followup"
+              },
+              {
+                "id": "equipment",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "supplies",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "handover",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "followup",
+                "note": "",
+                "outcome": "okay"
+              }
+            ],
+            "summary": "A separately corrected revision, keeping the original Android report intact."
+          }
+        }
+      ],
+      "reports": [
+        {
+          "id": "4d940f68-66fb-4e79-984c-dc9f73d30f25",
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "hash": "87f5766720b78d83b8acba450154d40781f6ce1243991d24b8c6cbe31f074690",
+          "state": "sent",
+          "error": "",
+          "revision": 2,
+          "attempts": 1,
+          "payload": {
+            "checks": [
+              {
+                "id": "access",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "workspace",
+                "note": "A replacement door label was requested by the site contact.",
+                "outcome": "followup"
+              },
+              {
+                "id": "equipment",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "supplies",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "handover",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "followup",
+                "note": "",
+                "outcome": "okay"
+              }
+            ],
+            "completedAt": "2026-12-12T04:48:10.974670Z",
+            "contact": "Jamie Lee",
+            "contract": "daymark-visit-v1",
+            "date": "2026-12-12",
+            "reportId": "4d940f68-66fb-4e79-984c-dc9f73d30f25",
+            "revision": 2,
+            "site": "Morrow House",
+            "summary": "A separately corrected revision, keeping the original Android report intact.",
+            "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20"
+          },
+          "receipt": {
+            "receivedAt": "2026-12-12T04:48:13.333033+00:00",
+            "reportId": "4d940f68-66fb-4e79-984c-dc9f73d30f25",
+            "serverId": "022f4a5c28f770bbc990539919b398e5",
+            "sha256": "87f5766720b78d83b8acba450154d40781f6ce1243991d24b8c6cbe31f074690"
+          }
+        },
+        {
+          "id": "76928d55-495e-4134-9096-f1105ba45f13",
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "hash": "e2fa6ec1cacdefd9ba24964a66ce3b155f8383475113742d769682f8cbd27dcc",
+          "state": "sent",
+          "error": "",
+          "revision": 1,
+          "attempts": 1,
+          "payload": {
+            "checks": [
+              {
+                "id": "access",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "workspace",
+                "note": "A replacement door label was requested by the site contact.",
+                "outcome": "followup"
+              },
+              {
+                "id": "equipment",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "supplies",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "handover",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "followup",
+                "note": "",
+                "outcome": "okay"
+              }
+            ],
+            "completedAt": "2026-12-12T04:47:57.343537Z",
+            "contact": "Jamie Lee",
+            "contract": "daymark-visit-v1",
+            "date": "2026-12-12",
+            "reportId": "76928d55-495e-4134-9096-f1105ba45f13",
+            "revision": 1,
+            "site": "Morrow House",
+            "summary": "Original synthetic handover recorded on this Android device.",
+            "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20"
+          },
+          "receipt": {
+            "receivedAt": "2026-12-12T04:48:04.423067+00:00",
+            "reportId": "76928d55-495e-4134-9096-f1105ba45f13",
+            "serverId": "022f4a5c28f770bbc990539919b398e5",
+            "sha256": "e2fa6ec1cacdefd9ba24964a66ce3b155f8383475113742d769682f8cbd27dcc"
+          }
+        }
+      ],
+      "journal": [
+        {
+          "id": 11,
+          "visitId": "bd5adee7-a8f2-4e2e-bff1-1f7c807f1ab0",
+          "event": "draft_saved",
+          "detail": "Revision 1 saved on this device.",
+          "at": "2026-12-12T04:48:14.261086Z"
+        },
+        {
+          "id": 10,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "receipt_verified",
+          "detail": "Exact report 4d940f68-66fb-4e79-984c-dc9f73d30f25 acknowledged by the owned reference API.",
+          "at": "2026-12-12T04:48:12.349929Z"
+        },
+        {
+          "id": 9,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "completed",
+          "detail": "Immutable report revision 2 queued locally.",
+          "at": "2026-12-12T04:48:11.063226Z"
+        },
+        {
+          "id": 8,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "revision_started",
+          "detail": "Contact clarified a follow-up during the original synthetic visit.",
+          "at": "2026-12-12T04:48:09.700093Z"
+        },
+        {
+          "id": 7,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "receipt_verified",
+          "detail": "Exact report 76928d55-495e-4134-9096-f1105ba45f13 acknowledged by the owned reference API.",
+          "at": "2026-12-12T04:48:04.568852Z"
+        },
+        {
+          "id": 6,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "sync_waiting",
+          "detail": "No verified receipt. The immutable report stays queued; the next sync checks its existing receipt first.",
+          "at": "2026-12-12T04:48:03.446977Z"
+        },
+        {
+          "id": 5,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "completed",
+          "detail": "Immutable report revision 1 queued locally.",
+          "at": "2026-12-12T04:47:57.421413Z"
+        },
+        {
+          "id": 4,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "draft_saved",
+          "detail": "Revision 1 saved on this device.",
+          "at": "2026-12-12T04:47:53.633593Z"
+        },
+        {
+          "id": 3,
+          "visitId": "a18b84f0-ff42-4fdd-a2b9-ebed0fbabbae",
+          "event": "created",
+          "detail": "Visit stored on this device.",
+          "at": "2026-12-12T04:47:48.390824Z"
+        },
+        {
+          "id": 2,
+          "visitId": "bd5adee7-a8f2-4e2e-bff1-1f7c807f1ab0",
+          "event": "created",
+          "detail": "Visit stored on this device.",
+          "at": "2026-12-12T04:47:48.376961Z"
+        },
+        {
+          "id": 1,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "created",
+          "detail": "Visit stored on this device.",
+          "at": "2026-12-12T04:47:48.330348Z"
+        }
+      ],
+      "offline": false,
+      "scope": "Local device records and bounded journal; no connection token is stored or exported."
+    },
+    "tokenExported": false
+  },
+  "phaseTwo": {
+    "actualAndroidProcessRestart": true,
+    "checkCount": 6,
+    "checks": [
+      "draft_survives_actual_android_force_stop_and_relaunch",
+      "original_completed_payload_matches_pre_restart_digest",
+      "cached_pdf_bytes_match_pre_restart_digest",
+      "separate_revision_receipts_survive_android_restart",
+      "pairing_token_is_not_persisted_or_implicitly_reconnected",
+      "restored_device_export_contains_no_pairing_credentials"
+    ],
+    "firstReportHash": "e2fa6ec1cacdefd9ba24964a66ce3b155f8383475113742d769682f8cbd27dcc",
+    "firstPdfSha256": "39efcbef65a4ba18bef5fbcd9dd55737ca9dfd16b4cc027c6c9bdd024d0b0f35",
+    "workspace": {
+      "contract": "daymark-device-v1",
+      "capturedAt": "2026-12-12T04:49:03.874543Z",
+      "deviceDate": "2026-12-12",
+      "visits": [
+        {
+          "id": "bd5adee7-a8f2-4e2e-bff1-1f7c807f1ab0",
+          "site": "Atelier 17",
+          "contact": "Alex Green",
+          "date": "2026-12-12",
+          "status": "draft",
+          "revision": 1,
+          "version": 2,
+          "draft": {
+            "checks": [
+              {
+                "id": "access",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "workspace",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "equipment",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "supplies",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "handover",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "followup",
+                "note": "",
+                "outcome": ""
+              }
+            ],
+            "summary": "Saved before stopping Android; this draft must survive the real process restart."
+          }
+        },
+        {
+          "id": "a18b84f0-ff42-4fdd-a2b9-ebed0fbabbae",
+          "site": "Harbour Annex",
+          "contact": "Taylor Quinn",
+          "date": "2026-12-12",
+          "status": "scheduled",
+          "revision": 1,
+          "version": 1,
+          "draft": {
+            "checks": [
+              {
+                "id": "access",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "workspace",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "equipment",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "supplies",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "handover",
+                "note": "",
+                "outcome": ""
+              },
+              {
+                "id": "followup",
+                "note": "",
+                "outcome": ""
+              }
+            ],
+            "summary": ""
+          }
+        },
+        {
+          "id": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "site": "Morrow House",
+          "contact": "Jamie Lee",
+          "date": "2026-12-12",
+          "status": "complete",
+          "revision": 2,
+          "version": 5,
+          "draft": {
+            "checks": [
+              {
+                "id": "access",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "workspace",
+                "note": "A replacement door label was requested by the site contact.",
+                "outcome": "followup"
+              },
+              {
+                "id": "equipment",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "supplies",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "handover",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "followup",
+                "note": "",
+                "outcome": "okay"
+              }
+            ],
+            "summary": "A separately corrected revision, keeping the original Android report intact."
+          }
+        }
+      ],
+      "reports": [
+        {
+          "id": "4d940f68-66fb-4e79-984c-dc9f73d30f25",
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "hash": "87f5766720b78d83b8acba450154d40781f6ce1243991d24b8c6cbe31f074690",
+          "state": "sent",
+          "error": "",
+          "revision": 2,
+          "attempts": 1,
+          "payload": {
+            "checks": [
+              {
+                "id": "access",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "workspace",
+                "note": "A replacement door label was requested by the site contact.",
+                "outcome": "followup"
+              },
+              {
+                "id": "equipment",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "supplies",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "handover",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "followup",
+                "note": "",
+                "outcome": "okay"
+              }
+            ],
+            "completedAt": "2026-12-12T04:48:10.974670Z",
+            "contact": "Jamie Lee",
+            "contract": "daymark-visit-v1",
+            "date": "2026-12-12",
+            "reportId": "4d940f68-66fb-4e79-984c-dc9f73d30f25",
+            "revision": 2,
+            "site": "Morrow House",
+            "summary": "A separately corrected revision, keeping the original Android report intact.",
+            "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20"
+          },
+          "receipt": {
+            "receivedAt": "2026-12-12T04:48:13.333033+00:00",
+            "reportId": "4d940f68-66fb-4e79-984c-dc9f73d30f25",
+            "serverId": "022f4a5c28f770bbc990539919b398e5",
+            "sha256": "87f5766720b78d83b8acba450154d40781f6ce1243991d24b8c6cbe31f074690"
+          }
+        },
+        {
+          "id": "76928d55-495e-4134-9096-f1105ba45f13",
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "hash": "e2fa6ec1cacdefd9ba24964a66ce3b155f8383475113742d769682f8cbd27dcc",
+          "state": "sent",
+          "error": "",
+          "revision": 1,
+          "attempts": 1,
+          "payload": {
+            "checks": [
+              {
+                "id": "access",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "workspace",
+                "note": "A replacement door label was requested by the site contact.",
+                "outcome": "followup"
+              },
+              {
+                "id": "equipment",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "supplies",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "handover",
+                "note": "",
+                "outcome": "okay"
+              },
+              {
+                "id": "followup",
+                "note": "",
+                "outcome": "okay"
+              }
+            ],
+            "completedAt": "2026-12-12T04:47:57.343537Z",
+            "contact": "Jamie Lee",
+            "contract": "daymark-visit-v1",
+            "date": "2026-12-12",
+            "reportId": "76928d55-495e-4134-9096-f1105ba45f13",
+            "revision": 1,
+            "site": "Morrow House",
+            "summary": "Original synthetic handover recorded on this Android device.",
+            "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20"
+          },
+          "receipt": {
+            "receivedAt": "2026-12-12T04:48:04.423067+00:00",
+            "reportId": "76928d55-495e-4134-9096-f1105ba45f13",
+            "serverId": "022f4a5c28f770bbc990539919b398e5",
+            "sha256": "e2fa6ec1cacdefd9ba24964a66ce3b155f8383475113742d769682f8cbd27dcc"
+          }
+        }
+      ],
+      "journal": [
+        {
+          "id": 11,
+          "visitId": "bd5adee7-a8f2-4e2e-bff1-1f7c807f1ab0",
+          "event": "draft_saved",
+          "detail": "Revision 1 saved on this device.",
+          "at": "2026-12-12T04:48:14.261086Z"
+        },
+        {
+          "id": 10,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "receipt_verified",
+          "detail": "Exact report 4d940f68-66fb-4e79-984c-dc9f73d30f25 acknowledged by the owned reference API.",
+          "at": "2026-12-12T04:48:12.349929Z"
+        },
+        {
+          "id": 9,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "completed",
+          "detail": "Immutable report revision 2 queued locally.",
+          "at": "2026-12-12T04:48:11.063226Z"
+        },
+        {
+          "id": 8,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "revision_started",
+          "detail": "Contact clarified a follow-up during the original synthetic visit.",
+          "at": "2026-12-12T04:48:09.700093Z"
+        },
+        {
+          "id": 7,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "receipt_verified",
+          "detail": "Exact report 76928d55-495e-4134-9096-f1105ba45f13 acknowledged by the owned reference API.",
+          "at": "2026-12-12T04:48:04.568852Z"
+        },
+        {
+          "id": 6,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "sync_waiting",
+          "detail": "No verified receipt. The immutable report stays queued; the next sync checks its existing receipt first.",
+          "at": "2026-12-12T04:48:03.446977Z"
+        },
+        {
+          "id": 5,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "completed",
+          "detail": "Immutable report revision 1 queued locally.",
+          "at": "2026-12-12T04:47:57.421413Z"
+        },
+        {
+          "id": 4,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "draft_saved",
+          "detail": "Revision 1 saved on this device.",
+          "at": "2026-12-12T04:47:53.633593Z"
+        },
+        {
+          "id": 3,
+          "visitId": "a18b84f0-ff42-4fdd-a2b9-ebed0fbabbae",
+          "event": "created",
+          "detail": "Visit stored on this device.",
+          "at": "2026-12-12T04:47:48.390824Z"
+        },
+        {
+          "id": 2,
+          "visitId": "bd5adee7-a8f2-4e2e-bff1-1f7c807f1ab0",
+          "event": "created",
+          "detail": "Visit stored on this device.",
+          "at": "2026-12-12T04:47:48.376961Z"
+        },
+        {
+          "id": 1,
+          "visitId": "ac73100e-dc47-4651-b164-9cf6a5145f20",
+          "event": "created",
+          "detail": "Visit stored on this device.",
+          "at": "2026-12-12T04:47:48.330348Z"
+        }
+      ],
+      "offline": false,
+      "scope": "Local device records and bounded journal; no connection token is stored or exported."
+    }
+  },
+  "boundary": "Two actual Android emulator scenarios, native SQLite, real local HTTP receiver and real package force-stop/relaunch. No physical device, iOS, store publication or external client API is claimed.",
+  "provenance": {
+    "ciRun": "https://github.com/SemmAlexx/daymark/actions/runs/48932069173",
+    "testedCommit": "b7cc7859c04d7e34d00fdf03194a1c767f51f34e",
+    "actualEmulatorApi": 36,
+    "captureMethod": "Flutter integration driver on actual Android emulator; source-owned synthetic visits and local Python receiver",
+    "physicalDeviceClaimed": false,
+    "iosClaimed": false
+  }
+}
